@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+    <body>
+        <h2> Asynchronous Functions </h2>
+        <h2 id="result"></h2>
+
+        <script>
+            async function multiply(a, b) {
+                let response = await a * b;
+                display(response);
+            }
+
+            function display(some) {
+                document.getElementById("result").innerHTML = some;
+            }
+
+            multiply(6, 7);
+        </script>
+    </body>
+</html>
